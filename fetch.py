@@ -7,7 +7,7 @@ import sys, getopt
 
 def usage():
     print("fetch.py [-c <configFile>]")
-    print("   configFile - Defalts to rvwhisper.ini")
+    print("   configFile - Defalts to config.ini")
 
 def fetchPage(url):
     # Fetch the given URL and return it as a string
@@ -20,7 +20,7 @@ def fetchPage(url):
 
 
 def main(argv):
-    configFile = 'bgw320.ini'
+    configFile = 'config.ini'
 
     try:
         opts, args = getopt.getopt(argv, "c", ["config="])
